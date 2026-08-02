@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chiropody &amp; Foot Care Clinic</title>
+<meta name="description" content="Chiropody and foot care clinic website.">
+<meta name="theme-color" content="#0f6e63">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230f6e63'/%3E%3Cpath d='M8 17c-1.5 0-2.5-1.3-2.5-3 0-2 1.5-3 1.5-5S6 6 6 6c1.7 0 3 1.6 3 3.5 0 1.3-.6 2-.6 3.2 0 1.1.8 1.8 1.9 1.8.9 0 1.5-.6 1.5-1.6 0-1-.7-1.6-.7-2.8 0-1.9 1.4-3.4 3.1-3.4 0 0-1.2 1.2-1.2 3 0 1.6 1.3 2.6 1.3 4.4 0 1.7-1.3 2.9-3 2.9-1 0-1.7-.4-2.3-1-.5.7-1.3 1-2 1z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header" id="site-header">
+  <div class="nav-container">
+    <a class="logo" href="#home" id="logo-link" aria-label="Clinic home">
+      <span class="logo-mark" id="logo-initials" aria-hidden="true"></span>
+      <span class="logo-text" id="clinic-name-nav"></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <ul class="nav-list" id="nav-list"></ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" id="header-cta" href="#contact">Book an Appointment</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-heading"></h1>
+        <p class="hero-subheading" id="hero-subheading"></p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" id="hero-primary-cta" href="#contact"></a>
+          <a class="btn btn-outline btn-lg" id="hero-secondary-cta" href="#services"></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-visual-circle">
+          <svg viewBox="0 0 24 24" class="hero-icon" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 17c-1.5 0-2.5-1.3-2.5-3 0-2 1.5-3 1.5-5S6 6 6 6c1.7 0 3 1.6 3 3.5 0 1.3-.6 2-.6 3.2 0 1.1.8 1.8 1.9 1.8.9 0 1.5-.6 1.5-1.6 0-1-.7-1.6-.7-2.8 0-1.9 1.4-3.4 3.1-3.4 0 0-1.2 1.2-1.2 3 0 1.6 1.3 2.6 1.3 4.4 0 1.7-1.3 2.9-3 2.9-1 0-1.7-.4-2.3-1-.5.7-1.3 1-2 1z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <ul class="hero-highlights" id="hero-highlights"></ul>
+  </section>
+
+  <section class="section section-about" id="about">
+    <div class="section-inner about-grid">
+      <div class="about-media" aria-hidden="true">
+        <div class="about-media-frame">
+          <svg viewBox="0 0 24 24" class="about-icon" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="3.4"></circle>
+            <path d="M5 20c0-3.6 3.1-6.4 7-6.4s7 2.8 7 6.4"></path>
+          </svg>
+        </div>
+        <div class="about-stats" id="about-stats"></div>
+      </div>
+      <div class="about-content">
+        <p class="kicker" id="about-kicker"></p>
+        <h2 id="about-heading"></h2>
+        <p class="practitioner-name" id="about-practitioner"></p>
+        <div id="about-bio" class="about-bio"></div>
+        <h3 class="credentials-heading">Credentials</h3>
+        <ul class="credentials-list" id="about-credentials"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-services" id="services">
+    <div class="section-inner">
+      <div class="section-heading">
+        <p class="kicker" id="services-kicker"></p>
+        <h2 id="services-heading"></h2>
+        <p class="section-intro" id="services-intro"></p>
+      </div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt section-why" id="why-choose-us">
+    <div class="section-inner">
+      <h2 id="why-heading" class="section-heading-center"></h2>
+      <div class="why-grid" id="why-choose-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-foot-care" id="foot-care-info">
+    <div class="section-inner">
+      <div class="section-heading">
+        <p class="kicker" id="foot-care-kicker"></p>
+        <h2 id="foot-care-heading"></h2>
+        <p class="section-intro" id="foot-care-intro"></p>
+      </div>
+      <div class="accordion" id="foot-care-list"></div>
+      <p class="disclaimer-note">This information is educational and is not a substitute for a professional assessment. If you have a foot concern, please book an appointment.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="location">
+    <div class="section-inner location-grid">
+      <div class="location-details">
+        <p class="kicker" id="location-kicker"></p>
+        <h2 id="location-heading"></h2>
+        <div class="info-block">
+          <h3>Address</h3>
+          <address id="address-block"></address>
+          <a class="text-link" id="directions-link" href="#" target="_blank" rel="noopener noreferrer">Get directions →</a>
+        </div>
+        <div class="info-block">
+          <h3>Parking &amp; Transit</h3>
+          <p id="parking-note"></p>
+          <p id="transit-note"></p>
+        </div>
+      </div>
+      <div class="location-hours">
+        <h3>Hours of Operation</h3>
+        <table class="hours-table" id="hours-table">
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-contact" id="contact">
+    <div class="section-inner">
+      <div class="section-heading">
+        <p class="kicker" id="contact-kicker"></p>
+        <h2 id="contact-heading"></h2>
+        <p class="section-intro" id="contact-intro"></p>
+      </div>
+      <div class="contact-cards" id="contact-cards"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark" id="footer-logo-initials" aria-hidden="true"></span>
+      <span id="footer-clinic-name"></span>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-nav" id="footer-nav"></ul>
+    </nav>
+    <div class="footer-social" id="footer-social"></div>
+  </div>
+  <div class="footer-bottom">
+    <p id="footer-disclaimer" class="footer-disclaimer"></p>
+    <p class="footer-copyright">© <span id="footer-year"></span> <span id="footer-copyright-name"></span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

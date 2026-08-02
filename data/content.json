@@ -1,0 +1,173 @@
+{
+  "site": {
+    "title": "[Your Clinic Name] | Chiropody & Foot Care Clinic in Toronto",
+    "description": "[Your Clinic Name] is a Toronto chiropody clinic offering professional foot care, including diabetic foot care, ingrown toenail treatment, custom orthotics, and nail care.",
+    "themeColor": "#0f6e63"
+  },
+  "clinic": {
+    "name": "[Your Clinic Name]",
+    "logoInitials": "YC",
+    "tagline": "Professional Foot Care You Can Trust",
+    "phoneDisplay": "(000) 000-0000",
+    "phoneHref": "+10000000000",
+    "email": "info@yourclinic.com",
+    "address": {
+      "line1": "[123 Main Street, Suite 100]",
+      "line2": "Toronto, ON  [M0M 0M0]",
+      "mapQuery": "123 Main Street, Toronto, ON"
+    },
+    "hours": [
+      { "day": "Monday", "time": "9:00 AM – 5:00 PM" },
+      { "day": "Tuesday", "time": "9:00 AM – 5:00 PM" },
+      { "day": "Wednesday", "time": "9:00 AM – 7:00 PM" },
+      { "day": "Thursday", "time": "9:00 AM – 7:00 PM" },
+      { "day": "Friday", "time": "9:00 AM – 4:00 PM" },
+      { "day": "Saturday", "time": "9:00 AM – 1:00 PM" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "social": {
+      "facebook": "#",
+      "instagram": "#"
+    }
+  },
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Foot Care Library", "href": "#foot-care-info" },
+    { "label": "Hours & Location", "href": "#location" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Registered Chiropodist · Toronto, ON",
+    "heading": "Expert Foot Care for a Healthier, Pain-Free Life",
+    "subheading": "[Your Clinic Name] provides comprehensive chiropody and foot care services, from routine nail care to diabetic foot assessments and custom orthotics — in a comfortable, professional clinic setting.",
+    "primaryCta": { "label": "Book an Appointment", "hrefType": "phone" },
+    "secondaryCta": { "label": "View Our Services", "href": "#services" },
+    "highlights": [
+      { "icon": "shield-check", "text": "Registered Chiropodist" },
+      { "icon": "credit-card", "text": "Direct Billing Available" },
+      { "icon": "calendar-check", "text": "Same-Week Appointments" },
+      { "icon": "wheelchair", "text": "Wheelchair Accessible" }
+    ]
+  },
+  "about": {
+    "heading": "About Our Clinic",
+    "kicker": "Introduction",
+    "practitionerName": "[Chiropodist Name], D.Ch.",
+    "practitionerTitle": "Registered Chiropodist",
+    "bio": [
+      "[Your Clinic Name] was founded to provide Toronto residents with accessible, high-quality foot care in a warm and professional environment. Our clinic is led by a Chiropodist registered with the College of Chiropodists of Ontario, specializing in the assessment, diagnosis, and treatment of foot and lower limb conditions.",
+      "We take the time to listen to every patient, explain treatment options clearly, and create individualized care plans — whether you're managing a chronic condition like diabetes or simply need routine nail and skin care."
+    ],
+    "credentials": [
+      "Registered with the College of Chiropodists of Ontario",
+      "Member, Ontario Society of Chiropodists",
+      "Certified in diabetic foot assessment",
+      "Certified in custom orthotic fabrication"
+    ],
+    "stats": [
+      { "value": "10+", "label": "Years in Practice" },
+      { "value": "5,000+", "label": "Patients Treated" },
+      { "value": "4.9/5", "label": "Average Patient Rating" }
+    ]
+  },
+  "services": {
+    "heading": "Our Services",
+    "kicker": "Chiropody Care",
+    "intro": "We offer a full range of chiropody services for patients of all ages, using sterile instruments and evidence-based techniques.",
+    "items": [
+      {
+        "icon": "footprint",
+        "title": "General Foot Care & Nail Care",
+        "description": "Routine trimming and care for thickened, ingrown, or fungal nails, as well as corns and calluses, to keep your feet healthy and comfortable."
+      },
+      {
+        "icon": "droplet",
+        "title": "Diabetic Foot Care",
+        "description": "Comprehensive foot assessments and preventive care for patients with diabetes to reduce the risk of ulcers, infection, and complications."
+      },
+      {
+        "icon": "insole",
+        "title": "Custom Orthotics",
+        "description": "Biomechanical assessments and custom-molded orthotics to correct alignment issues and relieve pain in the feet, knees, and lower back."
+      },
+      {
+        "icon": "scalpel",
+        "title": "Ingrown Toenail Treatment",
+        "description": "Safe, minor in-clinic procedures to relieve pain and treat ingrown toenails, including nail bracing where appropriate."
+      },
+      {
+        "icon": "sparkle",
+        "title": "Corns, Calluses & Warts",
+        "description": "Professional removal and ongoing management of corns, calluses, and plantar warts to reduce pain and prevent recurrence."
+      },
+      {
+        "icon": "shoe",
+        "title": "Gait & Biomechanical Assessment",
+        "description": "Detailed evaluation of how you stand and walk to identify the root cause of foot, ankle, or lower limb pain."
+      }
+    ]
+  },
+  "footCareInfo": {
+    "heading": "Foot Care Library",
+    "kicker": "Patient Education",
+    "intro": "Learn more about common foot conditions we treat. This information is educational and does not replace an in-person assessment.",
+    "items": [
+      {
+        "title": "Diabetes & Your Feet",
+        "summary": "Why regular foot checks matter if you have diabetes.",
+        "details": "Diabetes can reduce circulation and sensation in the feet, making it harder to notice cuts, blisters, or infections. Regular chiropody visits help catch small issues before they become serious. We recommend a foot assessment at least once a year, or more often if you have existing nerve or circulation concerns."
+      },
+      {
+        "title": "Ingrown Toenails",
+        "summary": "Causes, prevention, and when to seek treatment.",
+        "details": "Ingrown toenails occur when the edge of the nail grows into the surrounding skin, often causing pain, redness, and swelling. Common causes include improper nail trimming, tight footwear, and injury. Avoid attempting to treat a painful or infected ingrown nail at home — a chiropodist can safely relieve pressure and prevent infection."
+      },
+      {
+        "title": "Plantar Fasciitis",
+        "summary": "Understanding heel pain and how it's managed.",
+        "details": "Plantar fasciitis is inflammation of the tissue connecting your heel to your toes, and is one of the most common causes of heel pain. It's often worse with your first steps in the morning. Treatment may include stretching, supportive footwear, custom orthotics, and activity modification."
+      },
+      {
+        "title": "Fungal Nail Infections",
+        "summary": "Recognizing and treating thickened or discoloured nails.",
+        "details": "Fungal nail infections can cause nails to become thickened, brittle, or discoloured. They are more common in adults and can be slow to resolve. We offer assessment and a range of treatment options, and can advise on the approach best suited to your situation."
+      },
+      {
+        "title": "Corns & Calluses",
+        "summary": "Why they form and how to manage them safely.",
+        "details": "Corns and calluses are areas of thickened skin that develop from repeated friction or pressure, often related to footwear or foot structure. While over-the-counter pads can help temporarily, professional removal and addressing the underlying cause offers longer-lasting relief."
+      },
+      {
+        "title": "Choosing Supportive Footwear",
+        "summary": "What to look for in shoes that support foot health.",
+        "details": "Supportive footwear should offer a stable heel, adequate arch support, a wide enough toe box, and cushioning appropriate for your activity level. Poorly fitting shoes are a common contributor to corns, calluses, bunions, and nail problems. Ask us for personalized footwear recommendations at your next visit."
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "heading": "Why Patients Choose Us",
+    "items": [
+      { "icon": "check-circle", "title": "Registered & Insured", "description": "Care provided by a Chiropodist registered with the College of Chiropodists of Ontario." },
+      { "icon": "clock", "title": "Convenient Hours", "description": "Evening and Saturday appointments available to fit your schedule." },
+      { "icon": "shield-check", "title": "Sterile, Safe Environment", "description": "Strict sterilization protocols and single-use instruments where required." },
+      { "icon": "credit-card", "title": "Direct Billing", "description": "We offer direct billing to most major insurance providers." }
+    ]
+  },
+  "location": {
+    "heading": "Hours & Location",
+    "kicker": "Visit Us",
+    "parkingNote": "[Parking information — e.g., free lot parking available behind the building.]",
+    "transitNote": "[Transit information — e.g., a short walk from the nearest TTC stop.]"
+  },
+  "contact": {
+    "heading": "Contact Us",
+    "kicker": "Get In Touch",
+    "intro": "Have a question or ready to book? Reach out by phone or email and our team will be happy to help."
+  },
+  "footer": {
+    "disclaimer": "The information on this website is provided for general educational purposes only and does not constitute medical advice. Please consult a registered chiropodist or physician for an individual assessment.",
+    "copyrightName": "[Your Clinic Name]"
+  }
+}
